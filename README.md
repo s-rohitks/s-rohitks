@@ -43,10 +43,15 @@
 - Handled production support: complex debugging, root-cause analysis, and UI/backend improvements.
 - Developed, deployed, and maintained applications across SAP BTP and on-premise environments.
 
-### SAP ABAP Developer — Wipro, Greater Noida *(May 2022 – Apr 2025)*
-- Designed and consumed OData V2 services and CDS views to power Fiori apps; created custom annotations for Fiori Elements.
-- Configured Fiori Launchpad roles, tiles, and catalogs for application access across user groups.
-- Gained end-to-end SDLC experience: requirements gathering, development, unit testing, transport management, and UAT support.
+### SAP S/4HANA ABAP & Fiori Developer — Wipro, Greater Noida *(May 2022 – Apr 2025)*
+- Built OData V2 services (SEGW) and CDS views that fed Fiori apps, and wrote custom annotations for Fiori
+Elements screens (List Report, Object Page).
+- Developed ABAP reports with ALV, including selection screens, data processing, and output.
+- Set up Fiori Launchpad roles, tiles, and catalogs so each user group could reach the apps they needed.
+- Handled production support: debugged difficult issues, found root causes, and fixed defects on both the ABAP
+and Fiori sides.
+- Turned functional specs into technical designs and enhancements, and moved transports across DEV, QA, PROD.
+- Covered the full development cycle: requirements, build, unit testing, and UAT support.
 
 ---
 
