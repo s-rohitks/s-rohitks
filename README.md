@@ -92,17 +92,21 @@ I'm open to collaboration and knowledge-sharing — feel free to browse my repos
 </div>
 
 
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/predator/assets/github-stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/predator/assets/github-stats-light.svg">
-    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/predator/assets/github-stats-dark.svg" alt="GitHub Stats" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-overview-light.svg">
+    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-overview-dark.svg" alt="GitHub Overview Metrics" width="100%">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-languages-light.svg">
+    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-languages-dark.svg" alt="Languages & Coding Habits" width="100%">
   </picture>
 </p>
-
 ---
 
 ### <img align='center' src='https://media2.giphy.com/media/UQDSBzfyiBKvgFcSTw/giphy.gif?cid=ecf05e47p3cd513axbek3f56ti3jzizq8hincw20jauyyfyw&rid=giphy.gif' width='29' /> Here's some humor for you:
