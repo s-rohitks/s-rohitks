@@ -1,0 +1,9 @@
+user: s-rohitks
+show: [summary, languages, contributions, streaks]
+count:
+  private: true
+  orgs: true
+look:
+  style: floating
+  color: github
+  background: none

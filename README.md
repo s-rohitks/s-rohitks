@@ -96,15 +96,22 @@ I'm open to collaboration and knowledge-sharing — feel free to browse my repos
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-overview-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-overview-light.svg">
-    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-overview-dark.svg" alt="GitHub Overview Metrics" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/summary-dark.svg">
+    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/summary-light.svg" width="400" alt="GitHub stats">
   </picture>
-  <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-languages-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-languages-light.svg">
-    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/metrics-languages-dark.svg" alt="Languages & Coding Habits" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/languages-light.svg" width="400" alt="Most used languages">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/contributions-dark.svg">
+    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/contributions-light.svg" width="400" alt="Notable contributions">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/streaks-dark.svg">
+    <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/streaks-light.svg" width="400" alt="Streaks">
   </picture>
 </p>
 ---
