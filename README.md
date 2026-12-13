@@ -95,27 +95,22 @@ I'm open to collaboration and knowledge-sharing — feel free to browse my repos
     <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/languages-light.svg" width="400" alt="Most used languages">
   </picture>
 </p>
-<p align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/streaks-dark.svg">
-          <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/streaks-light.svg" width="400" alt="Streaks">
-        </picture>
-      </td>
-      <td valign="middle">
-        <h3>Certifications</h3>
-        <ul>
-          <li>SAP Certified Development Associate — ABAP (NetWeaver 7.50)</li>
-          <li>Microsoft Azure Fundamentals (AZ-900)</li>
-          <li>SAP Workflow (Udemy)</li>
-          <li>Generative AI Fundamentals</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/streaks-dark.svg">
+        <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/cards/streaks-light.svg" width="400" alt="Streaks">
+      </picture>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/certifications-dark.svg">
+        <img src="https://raw.githubusercontent.com/s-rohitks/s-rohitks/main/assets/certifications-light.svg" width="400" alt="Certifications">
+      </picture>
+    </td>
+  </tr>
+</table>
 ---
 
 ### <img align='center' src='https://media2.giphy.com/media/UQDSBzfyiBKvgFcSTw/giphy.gif?cid=ecf05e47p3cd513axbek3f56ti3jzizq8hincw20jauyyfyw&rid=giphy.gif' width='29' /> Here's some humor for you:

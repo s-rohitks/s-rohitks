@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 450 219" role="img" aria-labelledby="title desc">
+  <title id="title">Certifications</title>
+  <desc id="desc">SAP Certified Development Associate in ABAP NetWeaver 7.50; Microsoft Azure Fundamentals AZ-900; SAP Workflow; Generative AI Fundamentals.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .title { fill: #8b949e; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; }
+    .item { fill: #c9d1d9; font-size: 13px; }
+    .mark { fill: #58a6ff; }
+    .divider { stroke: #30363d; }
+  </style>
+  <text class="title" x="24" y="34">CERTIFICATIONS</text>
+  <path class="divider" d="M24 49H426"/>
+  <circle class="mark" cx="30" cy="70" r="3"/>
+  <text class="item" x="43" y="75">SAP Certified Development Associate</text>
+  <text class="item" x="43" y="93">ABAP (NetWeaver 7.50)</text>
+  <circle class="mark" cx="30" cy="117" r="3"/>
+  <text class="item" x="43" y="122">Microsoft Azure Fundamentals (AZ-900)</text>
+  <circle class="mark" cx="30" cy="153" r="3"/>
+  <text class="item" x="43" y="158">SAP Workflow (Udemy)</text>
+  <circle class="mark" cx="30" cy="189" r="3"/>
+  <text class="item" x="43" y="194">Generative AI Fundamentals</text>
+</svg>
