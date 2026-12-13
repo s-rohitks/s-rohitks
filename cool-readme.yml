@@ -1,5 +1,5 @@
 user: s-rohitks
-show: [summary, languages, contributions, streaks]
+show: [summary, languages, streaks]
 count:
   private: true
   orgs: true
