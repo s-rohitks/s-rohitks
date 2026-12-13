@@ -22,15 +22,12 @@
 - 🎓 B.Tech, Computer Science — A.K.T.U. (2018 – 2022)
 - ⚡ Strengths: independent contributor, distributed-team collaborator, fast learner, proactive problem solver
 
----
 
 ## Core Skills
 
 **ABAP / S/4HANA:** RAP (ABAP RESTful Programming Model), CDS Views, OData V2/V4
 **Fiori / UI:** SAPUI5, Fiori Elements (List Report, Object Page, Analytical List Page), Fiori Launchpad Configuration
 **Platform & Tools:** SAP BTP, Business Application Studio (BAS), Eclipse ADT, Web IDE, Launchpad Site Manager
-
----
 
 ## Professional Experience
 
@@ -53,8 +50,6 @@ and Fiori sides.
 - Turned functional specs into technical designs and enhancements, and moved transports across DEV, QA, PROD.
 - Covered the full development cycle: requirements, build, unit testing, and UAT support.
 
----
-
 ## Get in Touch
 
 📧 [rohitks.vns@gmail.com](mailto:rohitks.vns@gmail.com)
@@ -62,8 +57,6 @@ and Fiori sides.
 🐙 [github.com/s-rohitks](https://github.com/s-rohitks)
 
 I'm open to collaboration and knowledge-sharing — feel free to browse my repos, open an issue, or reach out directly.
-
----
 
 ## 🛠 Tech Stack
 <div>
@@ -81,7 +74,6 @@ I'm open to collaboration and knowledge-sharing — feel free to browse my repos
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" title="GitHub" alt="GitHub" width="40" height="40"/>&nbsp;
 </div>
-
 
 
 <p align="center">
@@ -110,7 +102,6 @@ I'm open to collaboration and knowledge-sharing — feel free to browse my repos
     </td>
   </tr>
 </table>
----
 
 ### <img align='center' src='https://media2.giphy.com/media/UQDSBzfyiBKvgFcSTw/giphy.gif?cid=ecf05e47p3cd513axbek3f56ti3jzizq8hincw20jauyyfyw&rid=giphy.gif' width='29' /> Here's some humor for you:
 
