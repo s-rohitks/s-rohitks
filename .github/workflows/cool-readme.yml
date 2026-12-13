@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: pedrocatalao/github-cool-readme@v1
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
           output: ${{ runner.temp }}/cards
       - name: Publish the cards on the cards branch
         run: |
